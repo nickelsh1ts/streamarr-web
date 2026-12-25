@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,47475,t=>{"use strict";t.i(4800),t.S([88818,"FormattedMessage,K"])}]);
